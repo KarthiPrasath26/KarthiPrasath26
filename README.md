@@ -1,4 +1,14 @@
-## Hi there 👋
+## Hi, I'm Karthi Prasath 👋
+
+Data Engineering & Analytics student at Sathyabama Institute of Science and Technology.
+I build data pipelines, ETL systems, and ML-powered analytics.
+
+**Skills:** Python · SQL · Apache Kafka · Docker · PostgreSQL · Power BI · dbt
+
+**Currently building:** Real-time ETL pipeline with Apache Airflow
+
+📫 karthiprasath01@gmail.com | www.linkedin.com/in/karthi-prasath-s-
+
 
 <!--
 **KarthiPrasath26/KarthiPrasath26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
