@@ -5,7 +5,7 @@ I build data pipelines, ETL systems, and ML-powered analytics.
 
 **Skills:** Python · SQL · Apache Kafka · Docker · PostgreSQL · Power BI · dbt
 
-**Currently building:** Real-time ETL pipeline with Apache Airflow
+**Currently building:** Real-time ELT pipeline with dbt + PostgreSQL
 
 📫 karthiprasath01@gmail.com | www.linkedin.com/in/karthi-prasath-s-
 
